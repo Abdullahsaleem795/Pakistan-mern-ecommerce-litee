@@ -1,0 +1,17 @@
+{
+  "name": "pakistan-mern-ecommerce-kit-lite",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FREE LITE version of the Pakistan-ready MERN e-commerce starter kit: storefront, catalogue, cart and auth only. Full kit: https://saleemcraft43.gumroad.com/l/jtplf",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "seed": "npm --prefix server run seed",
+    "test": "npm --prefix server test",
+    "build": "npm --prefix client run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  },
+  "license": "MIT"
+}
